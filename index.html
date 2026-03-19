@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AuraEssence | Premium Fragrances in Pakistan</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-spray-can-sparkles"></i> <span>Aura</span>Essence
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#features">Why Us</a></li>
+            <li><a href="#collection">Collection</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-right">
+            <a href="https://wa.me/923328474776" class="nav-contact-btn" target="_blank">
+                <i class="fa-brands fa-whatsapp"></i> 03328474776
+            </a>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="reveal-text">Discover Your Signature Scent</h1>
+            <p class="reveal-text delay-1">Pakistan's most loved premium fragrances. Experience luxury that lasts all
+                day.</p>
+            <a href="#collection" class="btn primary-btn reveal-text delay-2"><i class="fa-solid fa-cart-shopping"></i>
+                Explore Collection</a>
+        </div>
+    </section>
+
+    <!-- New Features Section -->
+    <section id="features" class="features-section">
+        <div class="section-title">
+            <h2>Why Choose AuraEssence?</h2>
+            <div class="underline"></div>
+        </div>
+        <div class="feature-container">
+            <div class="feature-box hidden">
+                <i class="fa-solid fa-clock-rotate-left"></i>
+                <h3>Long Lasting</h3>
+                <p>Enjoy over 24 hours of projection and longevity. Our EDP extracts are highly concentrated.</p>
+            </div>
+            <div class="feature-box hidden">
+                <i class="fa-solid fa-leaf"></i>
+                <h3>Premium Ingredients</h3>
+                <p>Sourced from top perfume capitals to guarantee an identical, luxurious match to designer scents.</p>
+            </div>
+            <div class="feature-box hidden">
+                <i class="fa-solid fa-truck-fast"></i>
+                <h3>Fast & Free Delivery</h3>
+                <p>Get your favorite scents delivered free to your doorstep anywhere in Pakistan within 2-4 days.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="collection" class="products">
+        <div class="section-title">
+            <h2>Our Premium Collection</h2>
+            <div class="underline"></div>
+        </div>
+
+        <div class="filters fade-in">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="men">For Men</button>
+            <button class="filter-btn" data-filter="women">For Women</button>
+            <button class="filter-btn" data-filter="unisex">Unisex</button>
+        </div>
+
+        <div class="search-bar fade-in">
+            <input type="text" id="searchInput" placeholder="Search for your favorite scent...">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+            <!-- Products injected by JS -->
+        </div>
+    </section>
+
+    <!-- New Testimonials Section -->
+    <section id="reviews" class="reviews-section">
+        <div class="section-title">
+            <h2>What Our Customers Say</h2>
+            <div class="underline"></div>
+        </div>
+        <div class="testimonial-grid">
+            <div class="testimonial-card hidden">
+                <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="review-text">"The Aventus Noir is incredible! I sprayed it in the morning and could still
+                    smell it after gym. Highly recommend!"</p>
+                <div class="reviewer">- Ahmed Raza, Lahore</div>
+            </div>
+            <div class="testimonial-card hidden">
+                <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                        class="fa-solid fa-star-half-stroke"></i></div>
+                <p class="review-text">"Ruby Rouge is officially my signature scent. Smells exactly like the original.
+                    Delivery was super fast too."</p>
+                <div class="reviewer">- Fatima K., Karachi</div>
+            </div>
+            <div class="testimonial-card hidden">
+                <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="review-text">"Top-notch quality. I have bought 5 perfumes from them so far and each one
+                    exceeds my expectations."</p>
+                <div class="reviewer">- Usman Ali, Islamabad</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="contact-content">
+            <h2>Experience Luxury Today</h2>
+            <p>Order your favorite perfume directly via WhatsApp and get free delivery across Pakistan.</p>
+            <a href="https://wa.me/923328474776" class="btn whatsapp-btn hidden" target="_blank">
+                <i class="fa-brands fa-whatsapp"></i> Chat with us: 03328474776
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo"><i class="fa-solid fa-spray-can-sparkles"></i> <span>Aura</span>Essence</div>
+            <p class="tagline">Crafting unforgettable memories through scent.</p>
+            <div class="socials">
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-twitter"></i>
+            </div>
+            <div class="footer-contact">
+                <p><i class="fa-solid fa-phone"></i> Call/WhatsApp: <strong>03328474776</strong></p>
+                <p><i class="fa-solid fa-envelope"></i> Email: <strong>m.ahmadsheraz24@gmail.com</strong></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 AuraEssence Pakistan. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
